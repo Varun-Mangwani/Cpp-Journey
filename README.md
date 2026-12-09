@@ -1,5 +1,9 @@
-# Cpp-Journey
+<p align="center">
+  <strong> C++ Journey Of Varun-Mangwani</strong></strong><br />
+  Text-Processing | OOPS | Day Wise Learning
+</p>
 
+ <img src="./cpluskit.png" alt="cpluskit">
 <p align="center">
   <strong>A hands-on journey through C++ programming.</strong><br />
   Practice programs, object-oriented programming, problem-solving exercises, and text-processing experiments.
